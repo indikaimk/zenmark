@@ -322,6 +322,21 @@
   font-size: inherit;
 }
 
+.zenmark-preview-content .cq-ascii-diagram pre.cq-ascii-pre {
+  background-color: transparent;
+  color: #1e293b;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+  line-height: 1.15;
+  letter-spacing: 0;
+  white-space: pre;
+  tab-size: 4;
+}
+
 .zenmark-preview-content img {
   max-width: 100%;
   height: auto;
