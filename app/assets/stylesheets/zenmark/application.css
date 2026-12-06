@@ -337,6 +337,30 @@
   tab-size: 4;
 }
 
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg text,
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg .glyph {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  fill: #1e293b;
+}
+
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg line.part,
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg line,
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg circle,
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg rect {
+  stroke: #334155 !important;
+}
+
+.zenmark-preview-content .cq-ascii-diagram .cq-ascii-svg svg polygon {
+  stroke: #334155 !important;
+  fill: #334155 !important;
+}
+
 .zenmark-preview-content img {
   max-width: 100%;
   height: auto;
